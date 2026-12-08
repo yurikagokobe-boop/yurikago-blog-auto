@@ -17,8 +17,10 @@
       "phase": "active"
     },
     "blog:d46738cc32f539322d5eb419": {
-      "marker": "yurikago-auto-v1:c5f17d2c40a39db965b80c5c9b2619da8bf794ed91bec71ba057fb137aaa8e56",
-      "phase": "creating"
+      "article_id": "31204395",
+      "hash": "aac0e5fe59ca2bd875cf61f90c5e5d0c519897607b6074a02420651c2c423d7e",
+      "mode": "publish",
+      "phase": "active"
     },
     "blog:eda0f6576108b10eb3022371": {
       "phase": "baseline"
