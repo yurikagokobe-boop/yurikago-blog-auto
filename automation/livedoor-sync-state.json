@@ -2,8 +2,10 @@
   "blog_baseline_done": true,
   "posts": {
     "blog:33dd4a1b6bab300dbe0f4d1d": {
-      "marker": "yurikago-auto-v1:e9049d86b6c010f4d39da50b9da4d7f22e2b60db14904374e5fe843e99da77b3",
-      "phase": "creating"
+      "article_id": "31204394",
+      "hash": "8d5d53cf209cc97b464a8469330333d577813870ca601f230b9f4dc3ad3f083a",
+      "mode": "publish",
+      "phase": "active"
     },
     "blog:480ae63a6361bbd6eb3dcdd0": {
       "phase": "baseline"
