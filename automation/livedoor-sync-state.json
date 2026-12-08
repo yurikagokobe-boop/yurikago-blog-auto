@@ -16,6 +16,10 @@
       "mode": "publish",
       "phase": "active"
     },
+    "blog:d46738cc32f539322d5eb419": {
+      "marker": "yurikago-auto-v1:c5f17d2c40a39db965b80c5c9b2619da8bf794ed91bec71ba057fb137aaa8e56",
+      "phase": "creating"
+    },
     "blog:eda0f6576108b10eb3022371": {
       "phase": "baseline"
     },
