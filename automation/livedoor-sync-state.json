@@ -662,8 +662,10 @@
       "phase": "active"
     },
     "schedule:2026-12-12:sannomiya": {
-      "marker": "yurikago-auto-v1:5ecdc38ae4be454584a42d1eb7a1d7eea9a6dcfe9886a213c2a873992f442b2b",
-      "phase": "creating"
+      "article_id": "31219229",
+      "hash": "4e279d0e091cce99799c5b7511c073a7f0b3b7a847a10a0663e90d1acbe50a6d",
+      "mode": "publish",
+      "phase": "active"
     }
   },
   "version": 1
