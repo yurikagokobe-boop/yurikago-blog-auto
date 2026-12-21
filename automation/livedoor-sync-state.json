@@ -781,6 +781,10 @@
       "mode": "publish",
       "phase": "active"
     },
+    "schedule:2026-12-22:amagasaki": {
+      "marker": "yurikago-auto-v1:751aefff03fb55857a27623224d41bd0cf6d232ae265f4b87e0f3b9c9a5e9d98",
+      "phase": "creating"
+    },
     "schedule:2026-12-22:sannomiya": {
       "article_id": "31254650",
       "hash": "1548c17ed54f06f860206d89826354c59b0a740111434e5c5f00fef9e40a3486",
