@@ -818,8 +818,10 @@
       "phase": "active"
     },
     "schedule:2026-12-25:amagasaki": {
-      "marker": "yurikago-auto-v1:c4595c8fc1ece0f2d72134930f6e46b997b643e1584a679560ad8b1812d50818",
-      "phase": "creating"
+      "article_id": "31265486",
+      "hash": "a235e900dfda84300d62b031aa114f5db4084595d1b55303aa5e4b9d87d8bbf0",
+      "mode": "publish",
+      "phase": "active"
     },
     "schedule:2026-12-25:sannomiya": {
       "article_id": "31265485",
