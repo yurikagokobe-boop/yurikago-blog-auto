@@ -864,6 +864,10 @@
       "hash": "11f24679fd23ccb091b833fac593957bdf325ce9d90c050235d2afee89e64af3",
       "mode": "publish",
       "phase": "active"
+    },
+    "schedule:2026-12-29:sannomiya": {
+      "marker": "yurikago-auto-v1:a2a8292997a87c8ec831c523802de7880987e9d4e741a2a8bf4ea552f7aec426",
+      "phase": "creating"
     }
   },
   "version": 1
