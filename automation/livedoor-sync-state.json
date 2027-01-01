@@ -912,6 +912,10 @@
       "hash": "3bdbd8ea09719b20fc18d7ffaa0a609f273e8f318daf891ee987a85d8e85dbde",
       "mode": "publish",
       "phase": "active"
+    },
+    "schedule:2027-01-02:sannomiya": {
+      "marker": "yurikago-auto-v1:ae9a0b6fea8377dda7ea90efb048a1ed5da2cb59279ef5b2ee69c012fb964953",
+      "phase": "creating"
     }
   },
   "version": 1
